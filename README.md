@@ -13,9 +13,11 @@ I was a Junior Developer for the Legislative Assembly of Ontario, contributing g
 - **Collaboration:** Worked closely with product managers and designers to ensure requirements were met and user feedback was integrated. Wore many hats on the team as needed, for example, stepping up to help with QA when testing fell behind schedule.  
 
 ## Screenshots
-![Month View](assets/month-view.png)
-![Date Picker](assets/date-picker.png)
+![Month View](assets/month.png)
+![Week View](assets/week.png)
+![Date Picker](assets/date-pickers.png)
 ![Tab Animation](assets/tab-animation.gif)
+![Search Animation](assets/search-animation.gif)
 
 ## Technologies & Skills
 - JavaScript, HTML, Drupal, CSS, XML, YAML, PHP, Node, Accessibility, UI/UX Design
